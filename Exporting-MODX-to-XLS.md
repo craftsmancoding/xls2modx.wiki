@@ -95,3 +95,5 @@ You can pass a JSON where condition to the `export` command to filter pages, e.g
 `php export --where='{"author":"3"}' my_modx.xls`
 
 The format of the JSON must evaluate to a hash that is a valid condition for xPDO's [getCollection](http://rtfm.modx.com/xpdo/2.x/class-reference/xpdo/xpdo.getcollection) method.
+
+Use the `help` function to see other options.
