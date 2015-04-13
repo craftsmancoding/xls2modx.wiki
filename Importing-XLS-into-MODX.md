@@ -1,0 +1,1 @@
+You can use the `xls2modx` to import page content from an XLS file into a MODX Revo install.
