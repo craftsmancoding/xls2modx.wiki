@@ -1,0 +1,1 @@
+You can use the `xls2modx` command-line utility to export MODX pages to an XLS file.
