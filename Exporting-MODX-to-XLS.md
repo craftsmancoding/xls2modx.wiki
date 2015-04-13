@@ -43,7 +43,7 @@ This step is optional.  If you want to dictate the columns in the XLS file gener
 If you don't want a particular field exported to your XLS file, delete that row from the map file or comment it out using a "#" at the beginning of the line.  E.g.
 
     modx2xls:
-#        pagetitle: pagetitle
+    #    pagetitle: pagetitle
 
 #### Rename Columns?
 
