@@ -51,6 +51,13 @@ Technically, you do not need a map file if your XLS file happens to already use 
 
 Usually, you will need to adjust how your XLS file is imported.  You control this by defining a MODX field name for any column that you want imported.
 
+Define any TVs that should be added to your MODX site in the "TVs" section.  These will be defined as Text TVs.
+
+There are a couple subtle controls defined in this file that affect how your file is imported.  These are defined inside the "Config" area.
+
+* **Config -> identifier** defines which field should be checked to avoid duplicates. (default: pagetitle)    
+* **Config -> update** defines the behavior that should be executed if a matching page is found.  If you are running the `import` command repeatedly, leaving this as "true" will ensure that MODX gets the latest version of the content.  If false, no further action is taken if a matching page is found. (default: true).
+
 ### How do I... 
 
 #### Skip Columns? 
@@ -58,7 +65,7 @@ Usually, you will need to adjust how your XLS file is imported.  You control thi
 If you don't want to import a particular column into MODX, delete that row from the map file or comment it out using a "#" at the beginning of the line.  E.g.
 
     xls2modx:
-#        Cruft: ''
+    #    Cruft: ''
 
 #### Rename Columns?
 
