@@ -1,6 +1,6 @@
 You can use the `xls2modx` command-line utility to export MODX pages to an XLS file.
 
-The process requires 2 steps: first a map file is generated using the `map:export` command.  This defines how the MODX fields and Template Variables (TVs) will map to XLS columns.  Once you have a valid mapping defined in a map file, you can reference this in the `export` command.  Follow along for how to do this.
+The process requires 2 steps: first a YML file is generated using the `map:export` command.  This file defines how the MODX fields and Template Variables (TVs) will map to XLS columns.  Once you have a valid mapping defined in a map file, you can reference the YML file in the `export` command.  Follow along for how to do this.
 
 ## 1. Generate a Map File
 
