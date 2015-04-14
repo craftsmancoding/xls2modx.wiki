@@ -1,6 +1,6 @@
 You can use the `xls2modx` to import page content from an XLS file into a MODX Revo install.
 
-The process requires 2 steps: first a map file is generated using the `map:import` command.  This defines how the XLS columns should map to MODX fields and Template Variables (TVs).  Once you have a valid mapping defined in a map file, you can reference this in the `import` command.  Follow along for how to do this.
+The process requires 2 steps: first a YML map file is generated using the `map:import` command.  This file defines how the XLS columns should map to MODX fields and Template Variables (TVs).  Once you have a valid mapping defined in a map file, you can reference this in the `import` command.  Follow along for how to do this.
 
 ## 1. Generate a Map File
 
