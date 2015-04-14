@@ -26,11 +26,38 @@ Specify where the yml file should be written.  The contents have several section
 
 ## 3. Customize your Mapping
 
-
+This is a complex task: your WordPress site has a lot of interrelated components and you need to ensure that you handle it appropriately.  
 
 ### How do I... 
 
-#### Skip Columns? 
+#### Skip Post Types? 
+
+WordPress tends to stash a *lot* of extraneous stuff in the database as "post-types", even when the content has nothing to do with posts.  To skip a particular post-type, delete or comment-out the line from the "post_types" section of the YML file, e.g.
+
+    post_types:
+    #    nav_menu_item: modDocument
+        page: modDocument
+        post: modDocument
+    #    wpcf7_contact_form: modDocument
+
+#### Specify default templates?
+
+If desired, you can assign a MODX template id to each detected post-type -- this kicks in for content other than pages because by default only WordPress *pages* can specify a custom template.
+
+    default_templates:
+        page: 1
+        post: 2        
+        custom: 3
+
+There's no need to define template ids for post-types that you do not wish to import.
+
+#### Specify templates?
+
+For your WordPress pages (or any custom post_type that may have a custom template assigned via a custom plugin), you can map specific WordPress templates to a specific MODX template.
+
+    templates:
+        some-page.php: 1
+        special-page.php: 2
 
 -------
 
@@ -39,5 +66,4 @@ Specify where the yml file should be written.  The contents have several section
 > **WARNING:** Back up your database before you import content!  
 
 
-`php xls2modx import:wp my_modx.xls /path/to/export.yml`
-
+`php xls2modx import:wp /path/to/yoursite.wordpress.xml /path/to/importwp.yml`
