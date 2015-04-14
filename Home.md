@@ -1,6 +1,8 @@
 Welcome to the xls2modx wiki!
 
-`xls2modx` is a command-line utility for moving page data into and out of MODX via XLS files.  **There is no GUI**.
+`xls2modx` is a command-line utility for moving page data into and out of MODX via XLS files.  It can save you many hours of painful bug-riddled migration.  
+
+> **NOTE:** This is a command-line utility. There is no GUI.  PHP 5.3 or greater is required.
 
 ## Installation
 
