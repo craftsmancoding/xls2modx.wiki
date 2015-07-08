@@ -6,6 +6,8 @@ Welcome to the xls2modx wiki!
 
 ## Installation
 
+This plugin can be installed like any MODX component from inside the MODX dashboard.  Or, if you are a developer, you can also install it using composer and Repoman: https://github.com/craftsmancoding/repoman
+
 In order to fund development, this utility requires a license which can be purchased from [Craftsman Coding](https://craftsmancoding.com/products/downloads/xls2modx/)
 
 Once you have obtained a valid license key, log into your MODX Revo manager, head to the System Settings, and paste it into the `xls2modx.license_key` setting.  Save it.
